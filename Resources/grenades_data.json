@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "name": "Window Smoke",
+    "type": "Smoke",
+    "x": 0.45,
+    "y": 0.52,
+    "videoUrl": "https://link_to_video.mp4",
+    "description": "Throw from spawn..."
+  }
+]
