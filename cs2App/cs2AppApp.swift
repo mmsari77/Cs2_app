@@ -11,7 +11,9 @@ import SwiftUI
 struct cs2AppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            // ИСПРАВЛЕНИЕ: Вызываем MainTabView вместо ContentView
+            MainTabView()
+                .preferredColorScheme(.dark) // Темная тема CS2
         }
     }
 }

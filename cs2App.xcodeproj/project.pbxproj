@@ -6,9 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1644FE5D2F38E02F00E3CFA8 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1644FE4D2F38CA9900E3CFA8 /* MainTabView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1644FE2E2F38C95500E3CFA8 /* cs2App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cs2App.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		1644FE432F38CA1C00E3CFA8 /* CS2UtilityApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CS2UtilityApp.swift; sourceTree = "<group>"; };
 		1644FE442F38CA2700E3CFA8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		1644FE452F38CA3200E3CFA8 /* Grenade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grenade.swift; sourceTree = "<group>"; };
 		1644FE462F38CA3900E3CFA8 /* MapModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapModel.swift; sourceTree = "<group>"; };
@@ -73,7 +76,6 @@
 			isa = PBXGroup;
 			children = (
 				1644FE442F38CA2700E3CFA8 /* ContentView.swift */,
-				1644FE432F38CA1C00E3CFA8 /* CS2UtilityApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -235,6 +237,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1644FE5D2F38E02F00E3CFA8 /* MainTabView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

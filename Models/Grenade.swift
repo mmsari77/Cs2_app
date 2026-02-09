@@ -1,24 +1,49 @@
-//
-//  Grenade.swift
-//  cs2App
-//
-//  Created by Meyrambek Turegeldiev on 08.02.2026.
-//
-
 import Foundation
+import SwiftUI
 
-enum GrenadeType: String, Codable, CaseIterable {
+// Перечисление типов гранат (Enum)
+// CaseIterable позволяет использовать их в Picker (например, в фильтрах)
+enum UtilityType: String, Codable, CaseIterable, Identifiable {
     case smoke = "Smoke"
     case flash = "Flash"
     case molotov = "Molotov"
+    case he = "HE Grenade"
+    
+    var id: String { self.rawValue }
+    
+    // Вычисляемое свойство для иконки (SF Symbols)
+    var icon: String {
+        switch self {
+        case .smoke: return "cloud.fill"     // Облако для смока
+        case .flash: return "bolt.fill"      // Молния для флешки
+        case .molotov: return "flame.fill"   // Огонь для молотова
+        case .he: return "burst.fill"
+        }
+    }
+    
+    // Вычисляемое свойство для цвета
+    var color: Color {
+        switch self {
+        case .smoke: return .gray
+        case .flash: return .yellow
+        case .molotov: return .orange
+        case .he: return .green
+        }
+    }
 }
 
+// Основная модель данных (Struct)
 struct Grenade: Identifiable, Codable {
-    let id: String
-    let name: String        // Название (например "Stairs")
-    let type: GrenadeType   // Тип
-    let x: Double           // Координата X (0.0 - 1.0)
-    let y: Double           // Координата Y (0.0 - 1.0)
-    let videoUrl: String
-    let description: String
+    var id: String
+    let mapName: String      // Название карты (Mirage, Dust 2)
+    let name: String         // Название раскидки (Window Smoke)
+    let type: UtilityType    // Тип (Smoke, Flash...)
+    
+    // Координаты на карте (от 0.0 до 1.0)
+    // Используются в GeometryReader для расстановки кнопок
+    let x: Double
+    let y: Double
+    
+    let description: String  // Текстовое описание
+    let videoURL: String     // Ссылка на видео
 }
